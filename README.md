@@ -1,4 +1,4 @@
-# Okta Workforce Project
+# 📦 Okta Workforce Project
 ![Okta](https://img.shields.io/badge/Okta-IAM-007DC1?style=for-the-badge&logo=okta&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active%20Directory-Integration-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![SAML](https://img.shields.io/badge/SAML%202.0-SSO-FF6B00?style=for-the-badge)
@@ -13,11 +13,11 @@
 **Certification Focus:** Preparing for Okta Certified Professional (OCP)  
 **Environment:** Okta Developer Tenant (*.okta.com - redacted) 
 
-## 5 Labs Architecture Overview
+## 🗺️ 5 Labs Architecture Overview
  ![Architecture_Overview](Overall_Architecture_Diagram.png)
 
 
-## Quick Navigation and Lab Execution Status
+## 🧭 Quick Navigation and Lab Execution Status
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
@@ -28,25 +28,23 @@
 | **Lab 5** | Access Governance | Completed | [Go to Lab 5 >>](#lab-5-Access-Governance) |
 
 ---
-## Executive Summary and Business Impact
+## 📈 Executive Summary and Business Impact
 Built end-to-end Okta IAM environment with RBAC, SAML SSO, MFA, JML, and access governance across five labs.
 - **RBAC Model:** Enforced least-privilege access through group-based role assignments.
 - **SAML SSO:** Configured Okta as an Identity Provider (IdP) for federated application access.
 - **MFA Security:** Protected privileged applications with MFA and step-up authentication.
 - **JML Lifecycle:** Automated Joiner, Mover, and Leaver access changes using profile attributes and group rules.
 - **Access Governance:** Managed temporary access, access reviews, and RBAC-based auditability.
-
 ---
 
-## Key Skills Demonstrated
-
+## 🛠️ Key Skills Demonstrated
 * RBAC Model
 * SAML SSO Integration
 * MFA Policy
 * JML Lifecycle
 * Access Governance
   
-## Technologies Used
+## 🧰 Technologies Used
 | Category | Technologies |
 |-----------|-------------|
 | Identity Platform | Okta Workforce Identity Cloud |
@@ -55,7 +53,7 @@ Built end-to-end Okta IAM environment with RBAC, SAML SSO, MFA, JML, and access 
 | Access Control | RBAC |
 | Lifecycle Management | JML |
 | Governance | Access Reviews |
-## Detailed Lab Implementations and Visual Proof
+## 🔍 Detailed Lab Implementations and Visual Proof
 
 <a id="lab-1-RBAC-Model"></a>
 ### Lab 1: RBAC Model
@@ -66,7 +64,7 @@ Set up role-based access in Okta where users get app access through their depart
 3) Cleaner and Scalable — Handles JML cleanly without leaving behind extra access. Helps the environment scale faster.
    
 <details>
-<summary>📸 <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
+<summary>🖼️  <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -98,7 +96,7 @@ Set up role-based access in Okta where users get app access through their depart
 * Assign via groups: Assigned app to IT-Admins group, not directly to Alex. Easily manageable and scalable.
 
 <details>
-<summary>📸 <b>Click Here to View Lab 2 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -127,7 +125,7 @@ Set up role-based access in Okta where users get app access through their depart
 * Assign policy to app, not to user: Assigned High Risk Admin Access Policy directly to IT Admin Portal app in Sign On > User authentication, so Alex Chen gets MFA prompt when he logs in.
 
 <details>
-<summary>📸 <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -156,7 +154,7 @@ Set up role-based access in Okta where users get app access through their depart
 * Leaver removes apps, keeps groups for audit: Deactivate = No apps assigned. HR-Team stays in Groups tab for audit history. Real flow: Deactivate now, Delete after 30 days.
 
 <details>
-<summary>📸 <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -207,13 +205,13 @@ Set up role-based access in Okta where users get app access through their depart
 ---
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
-## Original Repository & Credits
+## 🧬 Original Repository & Credits
 This hands-on lab series was adapted and built upon the foundational framework provided by [SuhaibAN/okta-workforce-iam-lab](https://github.com/SuhaibAN/okta-workforce-iam-lab). 
 
-### What I adapted:
+### 🔀 What I adapted:
 - Lab structure and overall flow
 
-### What I built / added myself:
+### 🛠️ What I built / added myself:
 - Added Overall Architectural diagram, and each lab architecture diagram.
 - Added PowerShell automation scripts.
 - Added screenshots and validation steps.
