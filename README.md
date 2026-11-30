@@ -4,7 +4,6 @@
 ![MFA](https://img.shields.io/badge/MFA-Adaptive-00B294?style=flat-square)
 ![RBAC](https://img.shields.io/badge/RBAC-Least_Privilege-555555?style=flat-square)
 ![JML](https://img.shields.io/badge/JML-Joiner_Mover_Leaver-2E7D32?style=flat-square)
-![Zero Trust](https://img.shields.io/badge/Zero_Trust-Architecture-000000?style=flat-square)
 
 **Author:** Sanjeev Shrestha | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
 **Target Roles:** IAM Engineer / Identity Engineer / Okta Engineer / Entra ID Engineer (2027)  
