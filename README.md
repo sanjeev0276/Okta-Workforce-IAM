@@ -10,7 +10,7 @@
 **Certification Focus:** Preparing for Okta Certified Professional (OCP)  
 **Environment:** Okta Developer Tenant (*.okta.com - redacted) 
 
-## 🗺️ 5 Labs Architecture Overview
+## 🗺️ Overall Architecture Overview
  ![Architecture_Overview](Overall_Architecture_Diagram.png)
 
 
