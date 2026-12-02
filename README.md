@@ -202,9 +202,6 @@ Set up role-based access in Okta where users get app access through their depart
 ---
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
----
-**🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
-
 ## 🧬 Original Repository & Credits
 This hands-on lab series was adapted and built upon the foundational framework provided by [SuhaibAN/okta-workforce-iam-lab](https://github.com/SuhaibAN/okta-workforce-iam-lab). 
 
@@ -215,7 +212,7 @@ This hands-on lab series was adapted and built upon the foundational framework p
 - Added Overall Architectural diagram, and each lab architecture diagram.
 - Added PowerShell automation scripts.
 - Added screenshots and validation steps.
-- All configurations, testing, and documentation in this repo.
-  
-Original work remains credited to its author. This repo is my hands-on implementation and extension of that framework.
+- All configurations, testing, and documentation in this repo. 
+---
+**🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
 
