@@ -6,9 +6,9 @@
 ![JML](https://img.shields.io/badge/JML-Joiner_Mover_Leaver-2E7D32?style=flat-square)
 
 **Author:** Sanjeev Shrestha | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
-**Target Roles:** IAM Engineer / Identity Engineer / Okta Engineer / Entra ID Engineer (2027)  
+**Target Roles:** IAM/IGA Engineer | Identity Engineer | Okta Engineer | Entra ID Engineer (2027)  
 **Certification Focus:** Preparing for Okta Certified Professional (OCP)  
-**Environment:** Okta Developer Tenant (*.okta.com - redacted) 
+**Environment:** Okta Workforce Identity Cloud 
 
 ## 🗺️ Overall Architecture Overview
  ![Architecture_Overview](Overall_Architecture_Diagram.png)
