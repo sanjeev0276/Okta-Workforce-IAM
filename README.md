@@ -6,8 +6,8 @@
 ![JML](https://img.shields.io/badge/JML-Joiner_Mover_Leaver-2E7D32?style=flat-square)
 
 **Author:** Sanjeev Shrestha | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
-**Target Roles:** IAM/IGA Engineer | Identity Engineer | Okta Engineer | Entra ID Engineer (2027)  
-**Certification Focus:** Preparing for Okta Certified Professional (OCP)  
+**Target Roles:** IAM/IGA Engineer | Identity Engineer | Okta Engineer | Entra ID Engineer  
+**Certification Focus:** Preparing for Okta Certified Professional  
 **Environment:** Okta Workforce Identity Cloud 
 
 ## 🗺️ Overall Architecture Overview
@@ -18,11 +18,11 @@
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
-| **Lab 1** | RBAC Model | Completed | [Go to Lab 1 >>](#lab-1-RBAC-Model) |
-| **Lab 2** | SAML SSO Integration | Completed | [Go to Lab 2 >>](#lab-2-SAML-SSO-Integration) |
-| **Lab 3** | MFA Policy | Completed | [Go to Lab 3 >>](#lab-3-MFA-Policy) |
-| **Lab 4** | JML Lifecycle | Completed | [Go to Lab 4 >>](#lab-4-JML-Lifecycle) |
-| **Lab 5** | Access Governance | Completed | [Go to Lab 5 >>](#lab-5-Access-Governance) |
+| **Lab 1** | RBAC Model | ✅ | [Go to Lab 1 >>](#lab-1-RBAC-Model) |
+| **Lab 2** | SAML SSO Integration | ✅ | [Go to Lab 2 >>](#lab-2-SAML-SSO-Integration) |
+| **Lab 3** | MFA Policy | ✅ | [Go to Lab 3 >>](#lab-3-MFA-Policy) |
+| **Lab 4** | JML Lifecycle | ✅ | [Go to Lab 4 >>](#lab-4-JML-Lifecycle) |
+| **Lab 5** | Access Governance |✅ | [Go to Lab 5 >>](#lab-5-Access-Governance) |
 
 ---
 ## 📈 Executive Summary and Business Impact
