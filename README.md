@@ -14,7 +14,7 @@
  ![Architecture_Overview](Overall_Architecture_Diagram.png)
 
 
-## 🧭 Quick Navigation and Lab Execution Status
+## 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
@@ -25,7 +25,7 @@
 | **Lab 5** | Access Governance |✅ | [Go to Lab 5 >>](#lab-5-Access-Governance) |
 
 ---
-## 📈 Executive Summary and Business Impact
+## 📈 Summary and Business Impact
 Built end-to-end Okta IAM environment with RBAC, SAML SSO, MFA, JML, and access governance across five labs.
 - **RBAC Model:** Enforced least-privilege access through group-based role assignments.
 - **SAML SSO:** Configured Okta as an Identity Provider (IdP) for federated application access.
@@ -50,7 +50,7 @@ Built end-to-end Okta IAM environment with RBAC, SAML SSO, MFA, JML, and access 
 | Access Control | RBAC |
 | Lifecycle Management | JML |
 | Governance | Access Reviews |
-## 🔍 Detailed Lab Implementations and Visual Proof
+## 🔍 Lab Details and Visual Proof
 
 <a id="lab-1-RBAC-Model"></a>
 ### Lab 1: RBAC Model
@@ -202,7 +202,7 @@ Set up role-based access in Okta where users get app access through their depart
 ---
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
-## 🧬 Original Repository & Credits
+### 🧬 References and Credits
 This hands-on lab series was adapted and built upon the foundational framework provided by [SuhaibAN/okta-workforce-iam-lab](https://github.com/SuhaibAN/okta-workforce-iam-lab). 
 
 ### 🔀 What I adapted:
