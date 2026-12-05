@@ -1,4 +1,4 @@
-## 📦 Okta Workforce Project
+### 📦 Okta Workforce Project
 ![Okta](https://img.shields.io/badge/Okta-Workforce_IAM-007DC1?style=flat-square&logo=okta&logoColor=white)
 ![SAML SSO](https://img.shields.io/badge/SAML_SSO-2.0-FF6A00?style=flat-square)
 ![MFA](https://img.shields.io/badge/MFA-Adaptive-00B294?style=flat-square)
@@ -10,11 +10,11 @@
 **Certification Focus:** Preparing for Okta Certified Professional  
 **Environment:** Okta Workforce Identity Cloud 
 
-## 🗺️ Overall Architecture Overview
+### 🗺️ Overall Architecture Overview
  ![Architecture_Overview](Overall_Architecture_Diagram.png)
 
 
-## 🧭 Quick Navigation and Status
+### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
@@ -34,14 +34,14 @@ Built end-to-end Okta IAM environment with RBAC, SAML SSO, MFA, JML, and access 
 - **Access Governance:** Managed temporary access, access reviews, and RBAC-based auditability.
 ---
 
-## 🛠️ Key Skills Demonstrated
+### 🛠️ Key Skills Demonstrated
 * RBAC Model
 * SAML SSO Integration
 * MFA Policy
 * JML Lifecycle
 * Access Governance
   
-## 🧰 Technologies Used
+### 🧰 Technologies Used
 | Category | Technologies |
 |-----------|-------------|
 | Identity Platform | Okta Workforce Identity Cloud |
@@ -50,8 +50,8 @@ Built end-to-end Okta IAM environment with RBAC, SAML SSO, MFA, JML, and access 
 | Access Control | RBAC |
 | Lifecycle Management | JML |
 | Governance | Access Reviews |
-## 🔍 Lab Details and Visual Proof
 
+## 🔍 Lab Details and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
 ### Lab 1: RBAC Model
 **Key Learnings and Takeaways:**
