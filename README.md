@@ -19,10 +19,10 @@
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
 | **Lab 1** | RBAC Model | ✅ | [**Go to Lab 1 >>**](#lab-1-RBAC-Model) |
-| **Lab 2** | SAML SSO Integration | ✅ | [Go to Lab 2 >>](#lab-2-SAML-SSO-Integration) |
-| **Lab 3** | MFA Policy | ✅ | [Go to Lab 3 >>](#lab-3-MFA-Policy) |
-| **Lab 4** | JML Lifecycle | ✅ | [Go to Lab 4 >>](#lab-4-JML-Lifecycle) |
-| **Lab 5** | Access Governance |✅ | [Go to Lab 5 >>](#lab-5-Access-Governance) |
+| **Lab 2** | SAML SSO Integration | ✅ | [**Go to Lab 2 >>**](#lab-2-SAML-SSO-Integration) |
+| **Lab 3** | MFA Policy | ✅ | [**Go to Lab 3 >>**](#lab-3-MFA-Policy) |
+| **Lab 4** | JML Lifecycle | ✅ | [**Go to Lab 4 >>**](#lab-4-JML-Lifecycle) |
+| **Lab 5** | Access Governance |✅ | [**Go to Lab 5 >>**](#lab-5-Access-Governance) |
 
 ---
 ### 📈 Summary and Business Impact
