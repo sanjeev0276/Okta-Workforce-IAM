@@ -25,7 +25,7 @@
 | **Lab 5** | Access Governance |✅ | [Go to Lab 5 >>](#lab-5-Access-Governance) |
 
 ---
-## 📈 Summary and Business Impact
+### 📈 Summary and Business Impact
 Built end-to-end Okta IAM environment with RBAC, SAML SSO, MFA, JML, and access governance across five labs.
 - **RBAC Model:** Enforced least-privilege access through group-based role assignments.
 - **SAML SSO:** Configured Okta as an Identity Provider (IdP) for federated application access.
