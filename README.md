@@ -11,7 +11,7 @@
 **Environment:** Okta Workforce Identity Cloud 
 
 ### 🗺️ Overall Architecture Overview
- ![Architecture_Overview](Overall_Architecture_Diagram_V3.png)
+ ![Architecture_Overview](Overall_Architecture_Diagram_old.png)
 
 
 ### 🧭 Quick Navigation and Status
