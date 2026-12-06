@@ -7,7 +7,7 @@
 
 **Author:** Sanjeev Shrestha | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
 **Target Roles:** IAM/IGA Engineer | Identity Engineer | Okta Engineer | Entra ID Engineer  
-**Certification Focus:** Preparing for Okta Certified Professional  
+**Certification:** Preparing for Okta Certified Professional  
 **Environment:** Okta Workforce Identity Cloud 
 
 ### 🗺️ Overall Architecture Overview
