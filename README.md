@@ -83,7 +83,7 @@ Set up role-based access in Okta where users get app access through their depart
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-2-SAML-SSO-Integration"></a>
 ### Lab 2: SAML SSO Integration
@@ -112,7 +112,7 @@ Set up role-based access in Okta where users get app access through their depart
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 <a id="lab-3-MFA-Policy"></a>
 ### Lab 3: MFA Policy
 
@@ -140,7 +140,7 @@ Set up role-based access in Okta where users get app access through their depart
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-4-JML-Lifecycle"></a>
 ### Lab 4: JML Lifecycle
@@ -172,7 +172,7 @@ Set up role-based access in Okta where users get app access through their depart
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-5-Access-Governance"></a>
 ### Lab 5: Access Governance
@@ -200,7 +200,7 @@ Set up role-based access in Okta where users get app access through their depart
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 ### 🧬 References and Credits
 This hands-on lab series was adapted and built upon the foundational framework provided by [SuhaibAN/okta-workforce-iam-lab](https://github.com/SuhaibAN/okta-workforce-iam-lab). 
