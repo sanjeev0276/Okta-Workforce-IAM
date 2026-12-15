@@ -5,14 +5,12 @@
 ![RBAC](https://img.shields.io/badge/RBAC-Least_Privilege-555555?style=flat-square)
 ![JML](https://img.shields.io/badge/JML-Joiner_Mover_Leaver-2E7D32?style=flat-square)
 
-**Author:** Sanjeev Shrestha | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
-**Target Roles:** IAM/IGA Engineer | Identity Engineer | Okta Engineer | Entra ID Engineer  
-**Certification:** Preparing for Okta Certified Professional  
-**Environment:** Okta Workforce Identity Cloud 
-
+**• Author:** Sanjeev Shrestha | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
+**• Target Roles:** IAM/IGA Engineer | Identity Engineer | Okta Engineer | Entra ID Engineer  
+**• Environment:** Okta Workforce Identity Cloud <br>
+**• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 ### 🗺️ Overall Architecture Overview
  ![Architecture_Overview](Overall_Architecture_Diagram_old.png)
-
 
 ### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
