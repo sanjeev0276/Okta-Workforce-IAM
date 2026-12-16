@@ -10,7 +10,7 @@
 **• Environment:** Okta Workforce Identity Cloud <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 ### 🗺️ Overall Architecture Overview
- ![Architecture_Overview](Overall_Architecture_Diagram_old.png)
+ ![Architecture_Overview](Overall_Architecture_Diagram.png)
 
 ### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
