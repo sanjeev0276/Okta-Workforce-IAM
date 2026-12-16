@@ -45,9 +45,8 @@ Built end-to-end Okta IAM environment with RBAC, SAML SSO, MFA, JML, and access 
 | Identity Platform | Okta Workforce Identity Cloud |
 | Authentication | MFA, Okta Verify |
 | Federation | SAML 2.0 SSO |
-| Access Control | RBAC |
-| Lifecycle Management | JML |
-| Governance | Access Reviews |
+| Access Control | RBAC, JML Lifecycle |
+| AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
 
 ## 🔍 Lab Details and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
