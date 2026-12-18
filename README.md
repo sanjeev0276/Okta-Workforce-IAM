@@ -6,7 +6,7 @@
 ![JML](https://img.shields.io/badge/JML-Joiner_Mover_Leaver-2E7D32?style=flat-square)
 
 **• Author:** Sanjeev Shrestha | DFW, TX  
-**• Target Roles:** IAM/IGA Engineer | SailPoint Engineer | Okta Engineer | Entra ID Engineer  
+**• Target Roles:** IAM/IGA Engineer | Entra ID • Okta • SailPoint • Active Directory | Engineer <br>
 **• Environment:** Okta Workforce Identity Cloud <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 ### 🗺️ Overall Architecture Overview
