@@ -52,10 +52,9 @@ Built end-to-end Okta IAM environment with RBAC, SAML SSO, MFA, JML, and access 
 <a id="lab-1-RBAC-Model"></a>
 ### 🔍 Lab 1: RBAC Model
 **🔑 Key Learnings and Takeaways:**
-Set up role-based access in Okta where users get app access through their department group, not individually. Example: HR-Team group -> HR Portal.
-1) More secure by default — Users only get what their role needs (least privilege), and we can review access by group, not person by person.
-2) Much faster and easier operations — Joiner / Mover / Leaver is just adding or removing someone from a group. No need to touch every app. This process is easier and faster.
-3) Cleaner and Scalable — Handles JML cleanly without leaving behind extra access. Helps the environment scale faster.
+* Users only get what their role needs (least privilege), we review access by group, not person by person.
+* JML is just adding or removing someone from a group. No need to touch every app. This process is easier and faster.
+* Handles JML cleanly without leaving behind extra access. Helps the environment scale faster.
    
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 1 Diagrams And Screenshots ➡️</strong></summary>
@@ -85,9 +84,9 @@ Set up role-based access in Okta where users get app access through their depart
 <a id="lab-2-SAML-SSO-Integration"></a>
 ### 🔍 Lab 2: SAML SSO Integration
 **🔑 Key Learnings and Takeaways:**
-* SAML is IdP trusting SP: Okta (IdP) sends a login proof to the test app (SP). Alex Chen gets access because he's in IT-Admins group - Alex Chen → IT-Admins → App. That's how all work apps work.
-* 4 fields must be exact: ACS URL (where to send login), Entity ID (app's ID), Name ID = Email, Username = Email. One typo and SSO fails.
-* Assign via groups: Assigned app to IT-Admins group, not directly to Alex. Easily manageable and scalable.
+* Okta (IdP) sends a login proof to the test app (SP). Alex Chen gets access because he's in IT-Admins group - Alex Chen → IT-Admins → App. 
+* ACS URL (where to send login), Entity ID (app's ID), Name ID = Email, Username = Email. One typo and SSO fails.
+* Assigned app to IT-Admins group, not directly to Alex. Easily manageable and scalable.
 
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
@@ -113,9 +112,9 @@ Set up role-based access in Okta where users get app access through their depart
 <a id="lab-3-MFA-Policy"></a>
 ### 🔍 Lab 3: MFA Policy
 **🔑 Key Learnings and Takeaways:**
-* Privileged apps need stronger login: IT Admin Portal is high-risk, so it needs Password + Okta Verify MFA for IT-Admins group, not just password like normal apps.
-* 2 rules matter: Rule 1 = IF IT-Admins THEN Password + Another Factor, Rule 2 = Catch-all Deny for everyone else. Without catch-all, anyone can get in.
-* Assign policy to app, not to user: Assigned High Risk Admin Access Policy directly to IT Admin Portal app in Sign On > User authentication, so Alex Chen gets MFA prompt when he logs in.
+* IT Admin Portal is high-risk, so it needs Password + Okta Verify MFA for IT-Admins group, not just password like normal apps.
+* Rule 1 = IF IT-Admins THEN Password + Another Factor, Rule 2 = Catch-all Deny for everyone else. Without catch-all, anyone can get in.
+* Assigned High Risk Admin Access Policy directly to IT Admin Portal app in Sign On > User authentication, Alex Chen gets MFA prompt when he logs in.
 
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 3 Diagrams And Screenshots ➡️</strong></summary>
@@ -141,9 +140,9 @@ Set up role-based access in Okta where users get app access through their depart
 <a id="lab-4-JML-Lifecycle"></a>
 ### 🔍 Lab 4: JML Lifecycle
 **🔑 Key Learnings and Takeaways:**
-* Group Rules automate JML: Department = Finance → Rule If Finance Then Finance-Team auto-assigns group and app. No manual work. This lab simulates an HR-driven identity lifecycle using Okta profile attributes and group rules. A real implementation would integrate an authoritative HR system.
-* Mover removes old access: Changed Department Finance→HR → Finance-Team auto-removed, HR-Team auto-added. Old app revoked, new app granted. Prevents extra access.
-* Leaver removes apps, keeps groups for audit: Deactivate = No apps assigned. HR-Team stays in Groups tab for audit history. Real flow: Deactivate now, Delete after 30 days.
+* Department = Finance → Rule If Finance Then Finance-Team auto-assigns group and app. No manual work. This lab simulates an HR-driven identity lifecycle using Okta profile attributes and group rules.
+* Changed Department Finance→HR → Finance-Team auto-removed, HR-Team auto-added. Old app revoked, new app granted. Prevents extra access.
+* Deactivate = No apps assigned. HR-Team stays in Groups tab for audit history. Real flow: Deactivate now, Delete after 30 days.
 
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 4 Diagrams And Screenshots ➡️</strong></summary>
@@ -172,9 +171,9 @@ Set up role-based access in Okta where users get app access through their depart
 <a id="lab-5-Access-Governance"></a>
 ### 🔍 Lab 5: Access Governance
 **🔑 Key Learnings and Takeaways:**
-* Temp group, not permanent team - Daniel HR needs Finance temporary - Created Finance-Portal-Temporary-Access group for Finance Portal, not Finance-Team - Prevents SoD HR+Finance
-* Applications tab shows source - My Apps shows HR + Finance, but Applications tab shows Finance via temp group and HR via HR-Team - Auditors check this - RBAC
-* Temp access must be removed - Lab 5 manual - No auto-remove - Prod needs Workflows for auto-revoke - Manual causes orphaned access
+* Daniel HR needs Finance temporary - Created Finance-Portal-Temporary-Access group for Finance Portal, not Finance-Team - Prevents SoD HR+Finance
+* My Apps shows HR + Finance, but Applications tab shows Finance via temp group and HR via HR-Team - Auditors check this - RBAC
+* Lab 5 manual - No auto-remove - Prod needs Workflows for auto-revoke - Manual causes orphaned access
 
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 5 Diagrams And Screenshots ➡️</strong></summary>
