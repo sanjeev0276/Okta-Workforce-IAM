@@ -17,11 +17,11 @@
 <a id="lab-execution-status"></a>
 |Lab|Key Area|Done|
 |-|-|-|
-|[**Go to Lab01  ➡️**](#lab-1-RBAC-Model)|RBAC Model|✅|
-|[**Go to Lab02  ➡️**](#lab-2-SAML-SSO-Integration)|SAML SSO Integration|✅|
-|[**Go to Lab03  ➡️**](#lab-3-MFA-Policy)|MFA Policy|✅|
-|[**Go to Lab04  ➡️**](#lab-4-JML-Lifecycle)|JML Lifecycle|✅|
-|[**Go to Lab05  ➡️**](#lab-5-Access-Governance)|Access Governance|✅|
+|[**Go to Lab01➡️**](#lab-1-RBAC-Model)|RBAC Model|✅|
+|[**Go to Lab02➡️**](#lab-2-SAML-SSO-Integration)|SAML SSO Integration|✅|
+|[**Go to Lab03➡️**](#lab-3-MFA-Policy)|MFA Policy|✅|
+|[**Go to Lab04➡️**](#lab-4-JML-Lifecycle)|JML Lifecycle|✅|
+|[**Go to Lab05➡️**](#lab-5-Access-Governance)|Access Governance|✅|
 
 ---
 ### 📈 Summary and Business Impact
